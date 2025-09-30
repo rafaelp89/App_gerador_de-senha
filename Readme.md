@@ -131,7 +131,7 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ## 👨‍💻 Desenvolvedor
 
-**Rafael Pereira**
+**Rafael Pereira.** <a href="https://www.linkedin.com/in/rafael-pereira-9306a4107">Linkedin</a>
 
 ---
 
